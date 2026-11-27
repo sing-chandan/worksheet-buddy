@@ -1,0 +1,477 @@
+{
+  "schemaVersion": 1,
+  "id": "maths-parts-of-day-reading-time-grade-2",
+  "title": "Parts of a Day & Reading Time",
+  "subject": "Maths",
+  "grade": "2",
+  "source": "Grade_2_Parts_of_a_Day_Reading_Time_ODA_442_Worksheet.pdf",
+  "reviewed": true,
+  "createdAt": "2026-11-27",
+  "questions": [
+    {
+      "id": "Q1",
+      "group": "A. School level",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Choose the correct parts of the day for breakfast, seeing stars, sunset and lunch, in that order.",
+      "hi": "नाश्ता करने, तारे देखने, सूर्यास्त और दोपहर का भोजन करने के लिए दिन के सही भाग इसी क्रम में चुनिए।",
+      "answers": [
+        "Morning; night; evening; afternoon"
+      ],
+      "options": [
+        "Morning; night; evening; afternoon",
+        "Night; morning; afternoon; evening",
+        "Morning; afternoon; night; evening",
+        "Evening; night; morning; afternoon"
+      ],
+      "optionsHi": [
+        "सुबह; रात; शाम; दोपहर",
+        "रात; सुबह; दोपहर; शाम",
+        "सुबह; दोपहर; रात; शाम",
+        "शाम; रात; सुबह; दोपहर"
+      ],
+      "explanation": "We usually eat breakfast in the morning, see stars at night, see sunset in the evening and eat lunch in the afternoon.",
+      "explanationHi": "हम आमतौर पर सुबह नाश्ता करते हैं, रात में तारे देखते हैं, शाम को सूर्यास्त देखते हैं और दोपहर में भोजन करते हैं।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q2",
+      "group": "A. School level",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Put the parts of a day in order, starting with morning.",
+      "hi": "सुबह से शुरू करके दिन के भाग सही क्रम में रखिए।",
+      "answers": [
+        "Morning → Afternoon → Evening → Night"
+      ],
+      "options": [
+        "Morning → Afternoon → Evening → Night",
+        "Night → Evening → Afternoon → Morning",
+        "Morning → Evening → Afternoon → Night",
+        "Afternoon → Morning → Night → Evening"
+      ],
+      "optionsHi": [
+        "सुबह, फिर दोपहर, फिर शाम, फिर रात",
+        "रात, फिर शाम, फिर दोपहर, फिर सुबह",
+        "सुबह, फिर शाम, फिर दोपहर, फिर रात",
+        "दोपहर, फिर सुबह, फिर रात, फिर शाम"
+      ],
+      "explanation": "Starting with morning: morning, afternoon, evening, night. The worksheet blanks are Night 4, Morning 1, Evening 3, Afternoon 2.",
+      "explanationHi": "सुबह से क्रम है: सुबह, दोपहर, शाम, रात। वर्कशीट में क्रमांक हैं: रात 4, सुबह 1, शाम 3, दोपहर 2।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q3",
+      "group": "A. School level",
+      "section": "custom",
+      "kind": "normal",
+      "en": "The short hand of a clock shows:",
+      "hi": "घड़ी की छोटी सुई क्या दिखाती है?",
+      "answers": [
+        "Hours"
+      ],
+      "options": [
+        "Minutes",
+        "Hours"
+      ],
+      "optionsHi": [
+        "मिनट",
+        "घंटे"
+      ],
+      "explanation": "The short hand shows hours. The long hand shows minutes.",
+      "explanationHi": "छोटी सुई घंटे दिखाती है। लंबी सुई मिनट दिखाती है।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q4",
+      "group": "A. School level",
+      "section": "custom",
+      "kind": "normal",
+      "en": "How many hours are there in one day?",
+      "hi": "एक दिन में कितने घंटे होते हैं?",
+      "answers": [
+        "24 hours"
+      ],
+      "options": [
+        "12 hours",
+        "24 hours",
+        "30 hours",
+        "60 hours"
+      ],
+      "optionsHi": [
+        "बारह घंटे",
+        "चौबीस घंटे",
+        "तीस घंटे",
+        "साठ घंटे"
+      ],
+      "explanation": "One full day has 24 hours.",
+      "explanationHi": "एक पूरे दिन में 24 घंटे होते हैं।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q5",
+      "group": "A. School level",
+      "section": "custom",
+      "kind": "normal",
+      "en": "When the long hand points to 12, we say _____.",
+      "hi": "जब लंबी सुई 12 पर होती है, तो हम _____ कहते हैं।",
+      "answers": [
+        "O’clock"
+      ],
+      "options": [
+        "O’clock",
+        "Half past",
+        "Always midnight"
+      ],
+      "optionsHi": [
+        "ठीक इतने बजे",
+        "साढ़े या आधा घंटा बीत चुका",
+        "हमेशा आधी रात"
+      ],
+      "explanation": "With the minute hand at 12, it is an exact o’clock time.",
+      "explanationHi": "मिनट की सुई 12 पर होने पर ठीक घंटे का समय होता है।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q6",
+      "group": "A. School level",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Choose an example of an activity you can do in the morning.",
+      "hi": "सुबह किए जा सकने वाले काम का एक उदाहरण चुनिए।",
+      "answers": [
+        "Brush your teeth after waking up"
+      ],
+      "options": [
+        "Brush your teeth after waking up",
+        "Look at stars at midnight",
+        "Eat lunch in the afternoon"
+      ],
+      "optionsHi": [
+        "जागने के बाद दाँत साफ़ करना",
+        "आधी रात को तारे देखना",
+        "दोपहर में भोजन करना"
+      ],
+      "explanation": "Brushing teeth after waking is one suitable example. Getting dressed or eating breakfast are also suitable morning activities.",
+      "explanationHi": "जागने के बाद दाँत साफ़ करना एक सही उदाहरण है। तैयार होना या नाश्ता करना भी सुबह के उचित काम हैं।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q7",
+      "group": "B. Read the clocks",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Read clocks a, b and c. Choose all three times in order.",
+      "hi": "घड़ियाँ क, ख और ग पढ़िए। तीनों के समय इसी क्रम में चुनिए।",
+      "answers": [
+        "3:00; 7:00; 10:30"
+      ],
+      "options": [
+        "3:00; 7:00; 10:30",
+        "12:15; 12:35; 6:50",
+        "3:00; 7:30; 10:00",
+        "3:30; 7:00; 11:30"
+      ],
+      "optionsHi": [
+        "तीन बजे; सात बजे; साढ़े दस बजे",
+        "बारह बजकर पंद्रह मिनट; बारह बजकर पैंतीस मिनट; छह बजकर पचास मिनट",
+        "तीन बजे; साढ़े सात बजे; दस बजे",
+        "साढ़े तीन बजे; सात बजे; साढ़े ग्यारह बजे"
+      ],
+      "explanation": "a is 3:00 and b is 7:00: their minute hands point to 12. In c, the minute hand points to 6 and the hour hand is between 10 and 11, so it is 10:30.",
+      "explanationHi": "क में तीन बजे और ख में सात बजे हैं: उनकी लंबी सुई 12 पर है। ग में लंबी सुई 6 पर और छोटी सुई 10 तथा 11 के बीच है, इसलिए साढ़े दस बजे हैं।",
+      "context": "",
+      "status": "suggested",
+      "sources": [],
+      "clocks": [
+        {
+          "label": "a)",
+          "hour": 3,
+          "minute": 0
+        },
+        {
+          "label": "b)",
+          "hour": 7,
+          "minute": 0
+        },
+        {
+          "label": "c)",
+          "hour": 10,
+          "minute": 30
+        }
+      ]
+    },
+    {
+      "id": "Q8",
+      "group": "B. Draw the hands",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Where should the hands be for a) 2 o’clock and b) half past 5?",
+      "hi": "क) दो बजे और ख) साढ़े पाँच बजे दिखाने के लिए सुइयाँ कहाँ होनी चाहिए?",
+      "answers": [
+        "a) Hour at 2, minute at 12; b) hour between 5 and 6, minute at 6"
+      ],
+      "options": [
+        "a) Hour at 2, minute at 12; b) hour between 5 and 6, minute at 6",
+        "a) Hour at 12, minute at 2; b) hour at 6, minute at 5",
+        "a) Hour at 2, minute at 6; b) hour at 5, minute at 12"
+      ],
+      "optionsHi": [
+        "क) छोटी सुई दो पर, लंबी बारह पर; ख) छोटी सुई पाँच और छह के बीच, लंबी छह पर",
+        "क) छोटी सुई बारह पर, लंबी दो पर; ख) छोटी सुई छह पर, लंबी पाँच पर",
+        "क) छोटी सुई दो पर, लंबी छह पर; ख) छोटी सुई पाँच पर, लंबी बारह पर"
+      ],
+      "explanation": "At 2:00, the hour hand is at 2 and the minute hand is at 12. At 5:30, the hour hand is halfway between 5 and 6, and the minute hand is at 6. Practise drawing them in Learn & create.",
+      "explanationHi": "दो बजे छोटी सुई 2 पर और लंबी 12 पर होती है। साढ़े पाँच बजे छोटी सुई 5 और 6 के बीच तथा लंबी 6 पर होती है। Learn & create में चित्र बनाने का अभ्यास कीजिए।",
+      "context": "",
+      "status": "suggested",
+      "sources": [],
+      "clocks": [
+        {
+          "label": "a) 2 o’clock",
+          "blank": true
+        },
+        {
+          "label": "b) Half past 5",
+          "blank": true
+        }
+      ]
+    },
+    {
+      "id": "Q9",
+      "group": "B. Match times to words",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Choose the correct words for 4:00, 8:30, 11:00 and 2:30, in order.",
+      "hi": "4:00, 8:30, 11:00 और 2:30 के लिए सही शब्द इसी क्रम में चुनिए।",
+      "answers": [
+        "Four o’clock; half past 8; eleven o’clock; half past 2"
+      ],
+      "options": [
+        "Four o’clock; half past 8; eleven o’clock; half past 2",
+        "Half past 4; eight o’clock; half past 11; two o’clock",
+        "Four o’clock; half past 2; eleven o’clock; half past 8"
+      ],
+      "optionsHi": [
+        "चार बजे; साढ़े आठ बजे; ग्यारह बजे; ढाई बजे",
+        "साढ़े चार बजे; आठ बजे; साढ़े ग्यारह बजे; दो बजे",
+        "चार बजे; ढाई बजे; ग्यारह बजे; साढ़े आठ बजे"
+      ],
+      "explanation": ":00 means o’clock. :30 means half past the hour.",
+      "explanationHi": "शून्य मिनट का अर्थ ठीक घंटे का समय है। तीस मिनट का अर्थ उस घंटे के बाद आधा घंटा है।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q10",
+      "group": "B. Read the hand positions",
+      "section": "custom",
+      "kind": "normal",
+      "en": "The long hand points to 6 and the short hand is between 9 and 10. What is the time?",
+      "hi": "लंबी सुई 6 पर और छोटी सुई 9 तथा 10 के बीच है। क्या समय है?",
+      "answers": [
+        "Half past 9"
+      ],
+      "options": [
+        "9 o’clock",
+        "Half past 9",
+        "Half past 10"
+      ],
+      "optionsHi": [
+        "नौ बजे",
+        "साढ़े नौ बजे",
+        "साढ़े दस बजे"
+      ],
+      "explanation": "The minute hand at 6 means 30 minutes past. The hour is 9, so it is 9:30.",
+      "explanationHi": "लंबी सुई 6 पर होने का अर्थ तीस मिनट बीतना है। घंटा नौ है, इसलिए साढ़े नौ बजे हैं।",
+      "context": "",
+      "status": "suggested",
+      "sources": [],
+      "clocks": [
+        {
+          "label": "Read this clock",
+          "hour": 9,
+          "minute": 30
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "group": "B. Fill in both blanks",
+      "section": "custom",
+      "kind": "normal",
+      "en": "6:00 is ____ o’clock. 12:30 is half past ____.",
+      "hi": "6:00 का अर्थ ठीक ____ बजे है। 12:30 का अर्थ ____ बजे के बाद आधा घंटा है।",
+      "answers": [
+        "Six; twelve"
+      ],
+      "options": [
+        "Six; twelve",
+        "Twelve; six",
+        "Six; six",
+        "Thirty; twelve"
+      ],
+      "optionsHi": [
+        "छह; बारह",
+        "बारह; छह",
+        "छह; छह",
+        "तीस; बारह"
+      ],
+      "explanation": "6:00 is six o’clock. 12:30 is half past twelve, also called twelve thirty.",
+      "explanationHi": "6:00 का अर्थ छह बजे है। 12:30 बारह बजे के बाद आधा घंटा है, जिसे साढ़े बारह बजे कहते हैं।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q12",
+      "group": "B. AM or PM",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Choose AM or PM: a) 7:00 in the morning; b) 8:00 at night.",
+      "hi": "AM या PM चुनिए: क) सुबह सात बजे; ख) रात आठ बजे।",
+      "answers": [
+        "a) AM; b) PM"
+      ],
+      "options": [
+        "a) AM; b) PM",
+        "a) PM; b) AM",
+        "a) AM; b) AM",
+        "a) PM; b) PM"
+      ],
+      "optionsHi": [
+        "क) ए एम; ख) पी एम",
+        "क) पी एम; ख) ए एम",
+        "क) ए एम; ख) ए एम",
+        "क) पी एम; ख) पी एम"
+      ],
+      "explanation": "7 in the morning is 7 AM. 8 at night is 8 PM.",
+      "explanationHi": "सुबह सात बजे 7 AM है। रात आठ बजे 8 PM है।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q13",
+      "group": "C. Olympiad level",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Meena starts reading at 6:30 in the evening and reads for half an hour. When does she finish?",
+      "hi": "मीना शाम साढ़े छह बजे पढ़ना शुरू करती है और आधा घंटा पढ़ती है। वह कब समाप्त करती है?",
+      "answers": [
+        "7:00 in the evening"
+      ],
+      "options": [
+        "7:00 in the evening",
+        "6:00 in the evening",
+        "7:30 in the evening",
+        "7:00 in the morning"
+      ],
+      "optionsHi": [
+        "शाम सात बजे",
+        "शाम छह बजे",
+        "शाम साढ़े सात बजे",
+        "सुबह सात बजे"
+      ],
+      "explanation": "6:30 PM + 30 minutes = 7:00 PM.",
+      "explanationHi": "शाम साढ़े छह बजे में तीस मिनट जोड़ने पर शाम सात बजे होते हैं।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q14",
+      "group": "C. Find the mistake",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Ravi says: “When the long hand points to 6, it is an o’clock time.” Is he correct? Choose the correct fact too.",
+      "hi": "रवि कहता है: “लंबी सुई 6 पर होने पर ठीक घंटे का समय होता है।” क्या वह सही है? सही बात भी चुनिए।",
+      "answers": [
+        "No; it is half past the hour."
+      ],
+      "options": [
+        "No; it is half past the hour.",
+        "Yes; it is always o’clock.",
+        "No; it is always midnight."
+      ],
+      "optionsHi": [
+        "नहीं; उस घंटे के बाद आधा घंटा बीत चुका है।",
+        "हाँ; हमेशा ठीक घंटे का समय है।",
+        "नहीं; हमेशा आधी रात है।"
+      ],
+      "explanation": "No. A minute hand at 6 means half past, not o’clock.",
+      "explanationHi": "नहीं। मिनट की सुई 6 पर होने का अर्थ आधा घंटा बीतना है, ठीक घंटे का समय नहीं।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q15",
+      "group": "C. Plan your day",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Choose one suitable example plan for waking up and eating dinner.",
+      "hi": "जागने और रात का खाना खाने के लिए एक उचित उदाहरण योजना चुनिए।",
+      "answers": [
+        "Wake up: 7 AM, morning; dinner: 8 PM, night"
+      ],
+      "options": [
+        "Wake up: 7 AM, morning; dinner: 8 PM, night",
+        "Wake up: 7 AM, night; dinner: 8 PM, morning",
+        "Wake up: 7 AM, afternoon; dinner: 8 PM, afternoon"
+      ],
+      "optionsHi": [
+        "जागना: सुबह सात बजे, सुबह; खाना: रात आठ बजे, रात",
+        "जागना: सुबह सात बजे, रात; खाना: रात आठ बजे, सुबह",
+        "जागना: सुबह सात बजे, दोपहर; खाना: रात आठ बजे, दोपहर"
+      ],
+      "explanation": "This is one suitable example, not a required routine. Your times can differ, but the time and part of day should agree.",
+      "explanationHi": "यह केवल एक उचित उदाहरण है, अनिवार्य दिनचर्या नहीं। आपके समय अलग हो सकते हैं, लेकिन समय और दिन का भाग मेल खाने चाहिए।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    }
+  ],
+  "lessons": [
+    {
+      "en": "The parts of a day are morning, afternoon, evening and night.",
+      "hi": "दिन के भाग हैं: सुबह, दोपहर, शाम और रात।"
+    },
+    {
+      "en": "The short hand shows the hour. The long hand shows the minutes.",
+      "hi": "छोटी सुई घंटा बताती है। लंबी सुई मिनट बताती है।"
+    },
+    {
+      "en": "When the minute hand points to 12, it is o’clock. When it points to 6, it is half past the hour.",
+      "hi": "मिनट की सुई 12 पर हो तो ठीक घंटे का समय है। 6 पर हो तो उस घंटे के बाद आधा घंटा बीत चुका है।"
+    },
+    {
+      "en": "At half past, the hour hand is halfway between two hour numbers. At 5:30 it is between 5 and 6.",
+      "hi": "आधा घंटा बीतने पर घंटे की सुई दो घंटों के बीच होती है। साढ़े पाँच बजे यह 5 और 6 के बीच होती है।"
+    },
+    {
+      "en": "One day has 24 hours. Morning times use AM; afternoon, evening and night before midnight use PM.",
+      "hi": "एक दिन में 24 घंटे होते हैं। सुबह के समय के लिए AM और दोपहर, शाम तथा आधी रात से पहले रात के समय के लिए PM होता है।"
+    }
+  ],
+  "notes": "All 15 numbered questions are included, with multipart questions grouped into complete-answer choices. Answers were checked against the teacher key and the printed clocks. Q8 checks the correct hand positions; actual drawing is ungraded in Learn & create. Q6 and Q15 use suitable examples, not the only valid personal answers. Score is questions correct out of 15.",
+  "creative": {
+    "en": "Draw clocks showing 2:00 and 5:30. Make the hour hand shorter than the minute hand. Write an activity you do in the morning, your usual wake-up time and dinner time, with the correct part of day. This work is not automatically graded.",
+    "hi": "दो बजे और साढ़े पाँच बजे दिखाने वाली घड़ियाँ बनाइए। घंटे की सुई मिनट की सुई से छोटी बनाइए। सुबह का एक काम, अपने जागने और खाना खाने का समय तथा दिन का सही भाग लिखिए। इस काम के अंक अपने आप नहीं दिए जाते।",
+    "response": "",
+    "drawingEnabled": true
+  }
+}
