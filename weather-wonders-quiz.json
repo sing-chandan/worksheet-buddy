@@ -1,0 +1,561 @@
+{
+  "schemaVersion": 1,
+  "id": "science-weather-wonders-grade-2",
+  "title": "Weather Wonders: Weather & Its Types",
+  "subject": "Science",
+  "grade": "2",
+  "source": "Grade_2_Weather_Wonders_Worksheet.pdf",
+  "reviewed": true,
+  "createdAt": "2026-12-01",
+  "questions": [
+    {
+      "id": "Q1",
+      "group": "A. Weather detectives",
+      "section": "custom",
+      "kind": "normal",
+      "en": "What is weather?",
+      "hi": "मौसम क्या है?",
+      "answers": [
+        "The condition of the air outside"
+      ],
+      "options": [
+        "The condition of the air outside",
+        "A type of animal",
+        "A kind of food"
+      ],
+      "optionsHi": [
+        "बाहर की हवा और वातावरण की स्थिति",
+        "एक प्रकार का जानवर",
+        "एक प्रकार का भोजन"
+      ],
+      "explanation": "Weather describes conditions outside, such as sunshine, rain, wind and temperature.",
+      "explanationHi": "मौसम बाहर की स्थिति बताता है, जैसे धूप, बारिश, हवा और तापमान।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q2",
+      "group": "A. Weather detectives",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Which weather is best for flying a kite?",
+      "hi": "पतंग उड़ाने के लिए कौन-सा मौसम सबसे अच्छा है?",
+      "answers": [
+        "Windy"
+      ],
+      "options": [
+        "Windy",
+        "Foggy",
+        "Snowy"
+      ],
+      "optionsHi": [
+        "हवा चलने वाला",
+        "कोहरे वाला",
+        "बर्फ़बारी वाला"
+      ],
+      "explanation": "A gentle wind helps a kite fly. Choose a safe open area away from power lines; never fly kites during a storm.",
+      "explanationHi": "हल्की हवा पतंग उड़ाने में मदद करती है। बिजली के तारों से दूर सुरक्षित खुली जगह चुनिए; तूफ़ान में पतंग कभी न उड़ाइए।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q3",
+      "group": "A. Match the weather",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Match rainy, sunny and snowy weather to what you might see.",
+      "hi": "बारिश, धूप और बर्फ़बारी वाले मौसम का सही दृश्य से मिलान कीजिए।",
+      "answers": [
+        "Rainy: raindrops; sunny: bright sunshine; snowy: snowflakes"
+      ],
+      "options": [
+        "Rainy: raindrops; sunny: bright sunshine; snowy: snowflakes",
+        "Rainy: sunshine; sunny: snowflakes; snowy: raindrops",
+        "Rainy: snowflakes; sunny: raindrops; snowy: sunshine"
+      ],
+      "optionsHi": [
+        "बारिश: पानी की बूँदें; धूप: चमकीली धूप; बर्फ़बारी: बर्फ़ के फाहे",
+        "बारिश: धूप; धूप: बर्फ़ के फाहे; बर्फ़बारी: पानी की बूँदें",
+        "बारिश: बर्फ़ के फाहे; धूप: पानी की बूँदें; बर्फ़बारी: धूप"
+      ],
+      "explanation": "Rainy matches raindrops, sunny matches bright sunshine and snowy matches snowflakes. The original letter matches are 1–B, 2–A, 3–C.",
+      "explanationHi": "बारिश का मिलान पानी की बूँदों से, धूप का चमकीली धूप से और बर्फ़बारी का बर्फ़ के फाहों से है। अक्षरों में मिलान है: 1–B, 2–A, 3–C।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q4",
+      "group": "A. Weather detectives",
+      "section": "custom",
+      "kind": "normal",
+      "en": "To keep rain off us, we use an umbrella when it is _____.",
+      "hi": "बारिश से बचने के लिए हम छाता तब इस्तेमाल करते हैं, जब मौसम _____ हो।",
+      "answers": [
+        "Rainy"
+      ],
+      "options": [
+        "Rainy",
+        "Dry and calm",
+        "Snow-free and cloudless"
+      ],
+      "optionsHi": [
+        "बारिश वाला",
+        "सूखा और शांत",
+        "बिना बर्फ़ और बिना बादल वाला"
+      ],
+      "explanation": "An umbrella can help keep rain off us.",
+      "explanationHi": "छाता हमें बारिश से बचाने में मदद करता है।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q5",
+      "group": "A. True or false",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Clouds can be seen in the sky on cloudy days.",
+      "hi": "बादल वाले दिनों में आकाश में बादल दिखाई देते हैं।",
+      "answers": [
+        "True"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "optionsHi": [
+        "सही",
+        "गलत"
+      ],
+      "explanation": "On cloudy days, clouds cover some or much of the sky.",
+      "explanationHi": "बादल वाले दिनों में बादल आकाश के कुछ या बड़े हिस्से को ढकते हैं।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q6",
+      "group": "A. Weather detectives",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Which weather helps clothes dry quickly outside?",
+      "hi": "कौन-सा मौसम बाहर कपड़े जल्दी सुखाने में मदद करता है?",
+      "answers": [
+        "Sunny and breezy"
+      ],
+      "options": [
+        "Sunny and breezy",
+        "Stormy",
+        "Foggy"
+      ],
+      "optionsHi": [
+        "धूप और हल्की हवा वाला",
+        "तूफ़ानी",
+        "कोहरे वाला"
+      ],
+      "explanation": "Sunshine and a breeze help water evaporate from clothes.",
+      "explanationHi": "धूप और हल्की हवा कपड़ों का पानी वाष्प बनकर उड़ने में मदद करती हैं।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q7",
+      "group": "A. Fill in the blank",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Moving air is called _____.",
+      "hi": "चलती हुई हवा को _____ कहते हैं।",
+      "answers": [
+        "Wind"
+      ],
+      "options": [
+        "Wind",
+        "Fog",
+        "Snow"
+      ],
+      "optionsHi": [
+        "पवन या हवा",
+        "कोहरा",
+        "बर्फ़"
+      ],
+      "explanation": "Moving air is wind.",
+      "explanationHi": "चलती हुई हवा को पवन कहते हैं।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q8",
+      "group": "A. Weather detectives",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Choose one suitable thing to wear on a cold day.",
+      "hi": "ठंडे दिन पहनने के लिए एक उचित चीज़ चुनिए।",
+      "answers": [
+        "A warm sweater"
+      ],
+      "options": [
+        "A warm sweater",
+        "Wet clothes",
+        "Only a thin summer vest"
+      ],
+      "optionsHi": [
+        "गर्म स्वेटर",
+        "गीले कपड़े",
+        "केवल गर्मियों की पतली बनियान"
+      ],
+      "explanation": "A sweater is one example of clothing that helps keep us warm. A warm coat is another suitable answer.",
+      "explanationHi": "स्वेटर हमें गर्म रखने वाले कपड़े का एक उदाहरण है। गर्म कोट भी उचित उत्तर हो सकता है।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q9",
+      "group": "B. Think and answer",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Choose two types of weather.",
+      "hi": "मौसम के दो प्रकार चुनिए।",
+      "answers": [
+        "Sunny and rainy"
+      ],
+      "options": [
+        "Sunny and rainy",
+        "Morning and night",
+        "Monday and Tuesday",
+        "Car and bus"
+      ],
+      "optionsHi": [
+        "धूप वाला और बारिश वाला",
+        "सुबह और रात",
+        "सोमवार और मंगलवार",
+        "कार और बस"
+      ],
+      "explanation": "Sunny and rainy are weather types. Windy, cloudy, foggy, snowy and stormy are other examples.",
+      "explanationHi": "धूप और बारिश मौसम के प्रकार हैं। हवा, बादल, कोहरा, बर्फ़बारी और तूफ़ान वाले मौसम दूसरे उदाहरण हैं।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q10",
+      "group": "B. Think and answer",
+      "section": "custom",
+      "kind": "normal",
+      "en": "What do dark clouds often tell us?",
+      "hi": "काले बादल अक्सर क्या बताते हैं?",
+      "answers": [
+        "Rain may be coming or the weather may change"
+      ],
+      "options": [
+        "Rain may be coming or the weather may change",
+        "It will never rain again",
+        "The Sun has disappeared forever"
+      ],
+      "optionsHi": [
+        "बारिश आ सकती है या मौसम बदल सकता है।",
+        "फिर कभी बारिश नहीं होगी।",
+        "सूरज हमेशा के लिए गायब हो गया है।"
+      ],
+      "explanation": "Dark clouds can be a sign of coming rain or changing weather; they do not guarantee rain every time.",
+      "explanationHi": "काले बादल बारिश आने या मौसम बदलने का संकेत हो सकते हैं; हर बार बारिश होना तय नहीं है।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q11",
+      "group": "B. Think and answer",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Why should we stay indoors during lightning?",
+      "hi": "बिजली चमकने के दौरान हमें अंदर क्यों रहना चाहिए?",
+      "answers": [
+        "Lightning is dangerous; a proper building is safer"
+      ],
+      "options": [
+        "Lightning is dangerous; a proper building is safer",
+        "Lightning is a toy",
+        "Standing under a tree is always safe"
+      ],
+      "optionsHi": [
+        "आकाशीय बिजली खतरनाक है; पक्के भवन के अंदर रहना अधिक सुरक्षित है।",
+        "आकाशीय बिजली एक खिलौना है।",
+        "पेड़ के नीचे खड़े रहना हमेशा सुरक्षित है।"
+      ],
+      "explanation": "Lightning can seriously hurt people. Stay in a proper building and follow adult safety guidance; do not shelter under a tree.",
+      "explanationHi": "आकाशीय बिजली गंभीर चोट पहुँचा सकती है। पक्के भवन में रहिए और बड़ों के सुरक्षा निर्देश मानिए; पेड़ के नीचे शरण मत लीजिए।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q12",
+      "group": "B. Personal activity",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Choose one suitable sunny-day activity.",
+      "hi": "धूप वाले दिन का एक उचित काम चुनिए।",
+      "answers": [
+        "Play outside when it is not too hot"
+      ],
+      "options": [
+        "Play outside when it is not too hot",
+        "Play for hours in extreme heat without water",
+        "Look directly at the Sun"
+      ],
+      "optionsHi": [
+        "जब बहुत गर्मी न हो, तब बाहर खेलना",
+        "बहुत तेज़ गर्मी में बिना पानी घंटों खेलना",
+        "सीधे सूरज को देखना"
+      ],
+      "explanation": "Outdoor play in suitable weather is one example. Choose safe activities, avoid extreme heat and take water breaks. Your own reasonable answer may differ.",
+      "explanationHi": "उचित मौसम में बाहर खेलना एक उदाहरण है। सुरक्षित काम चुनिए, बहुत तेज़ गर्मी से बचिए और पानी पीने के लिए विराम लीजिए। आपका अपना उचित उत्तर अलग हो सकता है।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q13",
+      "group": "B. Personal activity",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Choose one suitable rainy-day activity.",
+      "hi": "बारिश वाले दिन का एक उचित काम चुनिए।",
+      "answers": [
+        "Read a book indoors"
+      ],
+      "options": [
+        "Read a book indoors",
+        "Play on a flooded road",
+        "Swim outside during lightning"
+      ],
+      "optionsHi": [
+        "घर के अंदर किताब पढ़ना",
+        "पानी से भरी सड़क पर खेलना",
+        "बिजली चमकने पर बाहर तैरना"
+      ],
+      "explanation": "Reading indoors is one example. Drawing or playing an indoor game are other suitable activities.",
+      "explanationHi": "अंदर किताब पढ़ना एक उदाहरण है। चित्र बनाना या घर के अंदर खेलना भी उचित काम हैं।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q14",
+      "group": "B. Think and answer",
+      "section": "custom",
+      "kind": "normal",
+      "en": "How can weather affect the clothes we wear? Choose one correct example.",
+      "hi": "मौसम हमारे कपड़ों को कैसे प्रभावित करता है? एक सही उदाहरण चुनिए।",
+      "answers": [
+        "Wear a sweater when it is cold"
+      ],
+      "options": [
+        "Wear a sweater when it is cold",
+        "Wear a thick woollen coat in extreme heat",
+        "Wear wet clothes in freezing weather"
+      ],
+      "optionsHi": [
+        "ठंड में स्वेटर पहनना",
+        "बहुत तेज़ गर्मी में मोटा ऊनी कोट पहनना",
+        "कड़ाके की ठंड में गीले कपड़े पहनना"
+      ],
+      "explanation": "We choose clothes for the weather: warm clothes when cold and light clothes when hot.",
+      "explanationHi": "हम मौसम के अनुसार कपड़े चुनते हैं: ठंड में गर्म और गर्मी में हल्के कपड़े।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q15",
+      "group": "C. Weather in daily life",
+      "section": "custom",
+      "kind": "normal",
+      "en": "When the weather is very hot, we should:",
+      "hi": "जब बहुत गर्मी हो, तब हमें क्या करना चाहिए?",
+      "answers": [
+        "Drink water and stay cool"
+      ],
+      "options": [
+        "Wear a woollen coat",
+        "Drink water and stay cool",
+        "Play in the hot sun for a long time"
+      ],
+      "optionsHi": [
+        "ऊनी कोट पहनना",
+        "पानी पीना और ठंडी जगह रहना",
+        "तेज़ धूप में लंबे समय तक खेलना"
+      ],
+      "explanation": "Drink water, stay cool and avoid spending too long in strong heat.",
+      "explanationHi": "पानी पीजिए, ठंडी जगह रहिए और तेज़ गर्मी में बहुत देर रहने से बचिए।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q16",
+      "group": "C. Weather in daily life",
+      "section": "custom",
+      "kind": "normal",
+      "en": "What is fog?",
+      "hi": "कोहरा क्या है?",
+      "answers": [
+        "Tiny water droplets near the ground that make it hard to see"
+      ],
+      "options": [
+        "Tiny water droplets near the ground that make it hard to see",
+        "A bright rainbow",
+        "Strong sunshine"
+      ],
+      "optionsHi": [
+        "ज़मीन के पास पानी की छोटी-छोटी बूँदें, जिनसे देखना मुश्किल हो जाता है।",
+        "चमकीला इंद्रधनुष",
+        "तेज़ धूप"
+      ],
+      "explanation": "Fog is made of tiny water droplets suspended near the ground and reduces visibility.",
+      "explanationHi": "कोहरा ज़मीन के पास हवा में तैरती पानी की छोटी बूँदों से बनता है और दिखाई देना कम कर देता है।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q17",
+      "group": "C. Complete the pattern",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Complete this word pattern: Sunny, Rainy, Sunny, Rainy, _____.",
+      "hi": "शब्दों का क्रम पूरा कीजिए: धूप, बारिश, धूप, बारिश, _____।",
+      "answers": [
+        "Sunny"
+      ],
+      "options": [
+        "Sunny",
+        "Snowy",
+        "Foggy"
+      ],
+      "optionsHi": [
+        "धूप वाला",
+        "बर्फ़बारी वाला",
+        "कोहरे वाला"
+      ],
+      "explanation": "The words repeat Sunny, Rainy. The next word is Sunny. This is a pattern puzzle; real weather does not have to alternate this way.",
+      "explanationHi": "शब्द धूप, बारिश के क्रम में दोहराते हैं। अगला शब्द धूप है। यह क्रम की पहेली है; असली मौसम का ऐसे बदलना ज़रूरी नहीं।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q18",
+      "group": "C. Think and answer",
+      "section": "custom",
+      "kind": "normal",
+      "en": "It is windy outside. What could happen to leaves on a tree?",
+      "hi": "बाहर हवा चल रही है। पेड़ की पत्तियों को क्या हो सकता है?",
+      "answers": [
+        "They may move, flutter or fall"
+      ],
+      "options": [
+        "They may move, flutter or fall",
+        "They all turn into stones",
+        "They always stay perfectly still"
+      ],
+      "optionsHi": [
+        "वे हिल सकती हैं, फड़फड़ा सकती हैं या गिर सकती हैं।",
+        "वे सभी पत्थर बन जाती हैं।",
+        "वे हमेशा बिल्कुल स्थिर रहती हैं।"
+      ],
+      "explanation": "Wind can make leaves move, flutter and sometimes fall.",
+      "explanationHi": "हवा से पत्तियाँ हिल सकती हैं, फड़फड़ा सकती हैं और कभी-कभी गिर सकती हैं।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q19",
+      "group": "C. Weather in daily life",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Which weather may bring thunder and lightning?",
+      "hi": "कौन-सा मौसम गरज और बिजली ला सकता है?",
+      "answers": [
+        "Stormy"
+      ],
+      "options": [
+        "Sunny",
+        "Stormy",
+        "Calm"
+      ],
+      "optionsHi": [
+        "धूप वाला",
+        "तूफ़ानी",
+        "शांत"
+      ],
+      "explanation": "Stormy weather can bring thunder and lightning.",
+      "explanationHi": "तूफ़ानी मौसम में गरज और आकाशीय बिजली हो सकती है।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q20",
+      "group": "C. Be prepared",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Rain is forecast for tomorrow. Choose two things to carry or wear to prepare.",
+      "hi": "कल बारिश होने का पूर्वानुमान है। तैयारी के लिए ले जाने या पहनने की दो चीज़ें चुनिए।",
+      "answers": [
+        "An umbrella and a raincoat"
+      ],
+      "options": [
+        "An umbrella and a raincoat",
+        "Only sunglasses and a paper hat",
+        "A woollen blanket and an open notebook"
+      ],
+      "optionsHi": [
+        "छाता और रेनकोट",
+        "केवल धूप का चश्मा और कागज़ की टोपी",
+        "ऊनी कंबल और खुली कॉपी"
+      ],
+      "explanation": "An umbrella and raincoat are two suitable examples. Rain boots can also help.",
+      "explanationHi": "छाता और रेनकोट दो उचित उदाहरण हैं। बारिश के जूते भी मदद कर सकते हैं।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    }
+  ],
+  "lessons": [
+    {
+      "en": "Weather describes what it is like outside: sunny, rainy, cloudy, windy, foggy, snowy or stormy.",
+      "hi": "मौसम बाहर की स्थिति बताता है: धूप, बारिश, बादल, हवा, कोहरा, बर्फ़बारी या तूफ़ान।"
+    },
+    {
+      "en": "Wind is moving air. A breeze is a gentle wind.",
+      "hi": "पवन चलती हुई हवा है। समीर हल्की हवा है।"
+    },
+    {
+      "en": "Fog is tiny water droplets near the ground. It can make it difficult to see.",
+      "hi": "कोहरा ज़मीन के पास पानी की छोटी बूँदें हैं। इससे देखना मुश्किल हो सकता है।"
+    },
+    {
+      "en": "Choose clothes for the weather. Keep warm when cold, and drink water and stay cool when hot.",
+      "hi": "मौसम के अनुसार कपड़े चुनिए। ठंड में गर्म रहिए; गर्मी में पानी पीजिए और ठंडी जगह रहिए।"
+    },
+    {
+      "en": "During thunder and lightning, stay in a proper building and follow an adult’s safety instructions.",
+      "hi": "गरज और बिजली के दौरान पक्के भवन में रहिए और बड़ों के सुरक्षा निर्देश मानिए।"
+    }
+  ],
+  "notes": "All 20 questions are included and checked against the teacher key. Matching and two-part questions use complete-answer choices. Open-ended activities and clothing questions use suitable examples; other reasonable answers may also be correct. Q17 is a repeating word pattern, not a prediction that real weather always alternates. Score is questions correct out of 20.",
+  "creative": {
+    "en": "Describe today’s weather where you live. Write or draw one activity you enjoy on a sunny day and one on a rainy day. Explain which clothes you would choose and why. Your own reasonable answers can differ from the quiz examples. This activity is not automatically graded.",
+    "hi": "जहाँ आप रहते हैं, वहाँ आज के मौसम का वर्णन कीजिए। धूप और बारिश वाले दिन का अपना एक-एक पसंदीदा काम लिखिए या चित्र बनाइए। बताइए कि आप कौन-से कपड़े चुनेंगे और क्यों। आपके उचित उत्तर क्विज़ के उदाहरणों से अलग हो सकते हैं। इस काम के अंक अपने आप नहीं दिए जाते।",
+    "response": "",
+    "drawingEnabled": true
+  }
+}

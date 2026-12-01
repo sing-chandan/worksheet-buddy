@@ -1,0 +1,471 @@
+{
+  "schemaVersion": 1,
+  "id": "maths-elapsed-time-grade-2",
+  "title": "Elapsed Time: Start, Finish & Time Passed",
+  "subject": "Maths",
+  "grade": "2",
+  "source": "Grade_2_Elapsed_Time_ODA_442_Worksheet.pdf",
+  "reviewed": true,
+  "createdAt": "2026-12-01",
+  "questions": [
+    {
+      "id": "Q1",
+      "group": "A. School level",
+      "section": "custom",
+      "kind": "normal",
+      "en": "The short clock hand shows the ____. The long hand shows the ____.",
+      "hi": "घड़ी की छोटी सुई ____ बताती है। लंबी सुई ____ बताती है।",
+      "answers": [
+        "Hours; minutes"
+      ],
+      "options": [
+        "Hours; minutes",
+        "Minutes; hours",
+        "Days; weeks"
+      ],
+      "optionsHi": [
+        "घंटे; मिनट",
+        "मिनट; घंटे",
+        "दिन; सप्ताह"
+      ],
+      "explanation": "The short hand shows hours; the long hand shows minutes.",
+      "explanationHi": "छोटी सुई घंटे और लंबी सुई मिनट बताती है।",
+      "context": "",
+      "contextHi": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q2",
+      "group": "A. School level",
+      "section": "custom",
+      "kind": "normal",
+      "en": "When the minute hand points to 6, how many minutes past the hour does it show?",
+      "hi": "जब मिनट की सुई 6 पर होती है, तो घंटे के बाद कितने मिनट बीत चुके होते हैं?",
+      "answers": [
+        "30 minutes"
+      ],
+      "options": [
+        "15 minutes",
+        "30 minutes",
+        "60 minutes"
+      ],
+      "optionsHi": [
+        "पंद्रह मिनट",
+        "तीस मिनट",
+        "साठ मिनट"
+      ],
+      "explanation": "The 6 on the clock marks 30 minutes, or half past the hour.",
+      "explanationHi": "घड़ी पर 6 का अर्थ तीस मिनट, यानी उस घंटे के बाद आधा घंटा है।",
+      "context": "",
+      "contextHi": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q3",
+      "group": "A. School level",
+      "section": "custom",
+      "kind": "normal",
+      "en": "The hour hand points to 4 and the minute hand points to 12. What is the time?",
+      "hi": "घंटे की सुई 4 पर और मिनट की सुई 12 पर है। क्या समय है?",
+      "answers": [
+        "4:00"
+      ],
+      "options": [
+        "4:00",
+        "4:30",
+        "12:20"
+      ],
+      "optionsHi": [
+        "चार बजे",
+        "साढ़े चार बजे",
+        "बारह बजकर बीस मिनट"
+      ],
+      "explanation": "The minute hand at 12 means o’clock. The hour is 4, so the time is 4:00.",
+      "explanationHi": "मिनट की सुई 12 पर है, इसलिए ठीक घंटे का समय है। घंटा चार है, यानी चार बजे।",
+      "context": "",
+      "contextHi": "",
+      "status": "suggested",
+      "sources": [],
+      "clocks": [
+        {
+          "label": "Read this clock",
+          "hour": 4,
+          "minute": 0
+        }
+      ]
+    },
+    {
+      "id": "Q4",
+      "group": "A. School level",
+      "section": "custom",
+      "kind": "normal",
+      "en": "One hour = ____ minutes.",
+      "hi": "एक घंटा = ____ मिनट।",
+      "answers": [
+        "60"
+      ],
+      "options": [
+        "30",
+        "60",
+        "100"
+      ],
+      "optionsHi": [
+        "तीस",
+        "साठ",
+        "सौ"
+      ],
+      "explanation": "One hour has 60 minutes.",
+      "explanationHi": "एक घंटे में साठ मिनट होते हैं।",
+      "context": "",
+      "contextHi": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q5",
+      "group": "A. School level",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Which time is half past 7?",
+      "hi": "साढ़े सात बजे कौन-सा समय है?",
+      "answers": [
+        "7:30"
+      ],
+      "options": [
+        "7:00",
+        "7:30",
+        "8:30"
+      ],
+      "optionsHi": [
+        "सात बजे",
+        "साढ़े सात बजे",
+        "साढ़े आठ बजे"
+      ],
+      "explanation": "Half past 7 is 30 minutes after 7:00, so it is 7:30.",
+      "explanationHi": "साढ़े सात बजे, सात बजे के तीस मिनट बाद का समय है, यानी 7:30।",
+      "context": "",
+      "contextHi": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q6",
+      "group": "A. School level",
+      "section": "custom",
+      "kind": "normal",
+      "en": "How many minutes pass from 2:00 to 3:00?",
+      "hi": "दो बजे से तीन बजे तक कितने मिनट बीतते हैं?",
+      "answers": [
+        "60 minutes"
+      ],
+      "options": [
+        "30 minutes",
+        "60 minutes",
+        "90 minutes"
+      ],
+      "optionsHi": [
+        "तीस मिनट",
+        "साठ मिनट",
+        "नब्बे मिनट"
+      ],
+      "explanation": "2:00 to 3:00 is 1 hour, which is 60 minutes.",
+      "explanationHi": "दो बजे से तीन बजे तक एक घंटा, यानी साठ मिनट बीतते हैं।",
+      "context": "",
+      "contextHi": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q7",
+      "group": "B. Find elapsed times",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Find the time passed in each row: 9:00 → 9:30; 1:30 → 2:00; 4:00 → 5:00.",
+      "hi": "हर जोड़े में बीता समय बताइए: 9:00 से 9:30; 1:30 से 2:00; 4:00 से 5:00।",
+      "answers": [
+        "30 minutes; 30 minutes; 60 minutes"
+      ],
+      "options": [
+        "30 minutes; 30 minutes; 60 minutes",
+        "60 minutes; 30 minutes; 30 minutes",
+        "30 minutes; 60 minutes; 60 minutes",
+        "15 minutes; 15 minutes; 30 minutes"
+      ],
+      "optionsHi": [
+        "तीस मिनट; तीस मिनट; साठ मिनट",
+        "साठ मिनट; तीस मिनट; तीस मिनट",
+        "तीस मिनट; साठ मिनट; साठ मिनट",
+        "पंद्रह मिनट; पंद्रह मिनट; तीस मिनट"
+      ],
+      "explanation": "The first two intervals are half an hour each. The last interval is one full hour.",
+      "explanationHi": "पहले दोनों अंतराल आधा-आधा घंटा हैं। आखिरी अंतराल एक पूरा घंटा है।",
+      "context": "Start → End\n9:00 → 9:30\n1:30 → 2:00\n4:00 → 5:00",
+      "contextHi": "शुरुआत → अंत\nनौ बजे → साढ़े नौ बजे\nडेढ़ बजे → दो बजे\nचार बजे → पाँच बजे",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q8",
+      "group": "B. Find the finishing time",
+      "section": "custom",
+      "kind": "normal",
+      "en": "A class starts reading at 10:00 and reads for 30 minutes. When does it finish?",
+      "hi": "कक्षा दस बजे पढ़ना शुरू करती है और तीस मिनट पढ़ती है। वह कब समाप्त करती है?",
+      "answers": [
+        "10:30"
+      ],
+      "options": [
+        "10:30",
+        "11:00",
+        "9:30"
+      ],
+      "optionsHi": [
+        "साढ़े दस बजे",
+        "ग्यारह बजे",
+        "साढ़े नौ बजे"
+      ],
+      "explanation": "10:00 + 30 minutes = 10:30.",
+      "explanationHi": "दस बजे में तीस मिनट जोड़ने पर साढ़े दस बजे होते हैं।",
+      "context": "",
+      "contextHi": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q9",
+      "group": "B. Find the starting time",
+      "section": "custom",
+      "kind": "normal",
+      "en": "A game ended at 3:00 and lasted 1 hour. When did it start?",
+      "hi": "खेल तीन बजे समाप्त हुआ और एक घंटा चला। वह कब शुरू हुआ?",
+      "answers": [
+        "2:00"
+      ],
+      "options": [
+        "2:00",
+        "3:30",
+        "4:00"
+      ],
+      "optionsHi": [
+        "दो बजे",
+        "साढ़े तीन बजे",
+        "चार बजे"
+      ],
+      "explanation": "Work backwards: 3:00 − 1 hour = 2:00.",
+      "explanationHi": "पीछे गिनिए: तीन बजे से एक घंटा पहले दो बजे थे।",
+      "context": "",
+      "contextHi": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q10",
+      "group": "B. Use the timeline",
+      "section": "custom",
+      "kind": "normal",
+      "en": "A bus leaves at 8:30 and reaches school at 9:00. How long is the journey?",
+      "hi": "बस साढ़े आठ बजे निकलती है और नौ बजे स्कूल पहुँचती है। यात्रा में कितना समय लगता है?",
+      "answers": [
+        "30 minutes"
+      ],
+      "options": [
+        "15 minutes",
+        "30 minutes",
+        "60 minutes"
+      ],
+      "optionsHi": [
+        "पंद्रह मिनट",
+        "तीस मिनट",
+        "साठ मिनट"
+      ],
+      "explanation": "8:30 to 9:00 is one half-hour, or 30 minutes.",
+      "explanationHi": "साढ़े आठ बजे से नौ बजे तक आधा घंटा, यानी तीस मिनट हैं।",
+      "context": "Timeline: 8:30 → 9:00",
+      "contextHi": "समय-रेखा: साढ़े आठ बजे → नौ बजे",
+      "status": "suggested",
+      "sources": [],
+      "clocks": [
+        {
+          "label": "Start",
+          "hour": 8,
+          "minute": 30
+        },
+        {
+          "label": "Finish",
+          "hour": 9,
+          "minute": 0
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "group": "B. Choose the correct statement",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Which statement is correct?",
+      "hi": "कौन-सा कथन सही है?",
+      "answers": [
+        "30 minutes is half an hour."
+      ],
+      "options": [
+        "20 minutes is longer than 1 hour.",
+        "30 minutes is half an hour.",
+        "60 minutes is half an hour."
+      ],
+      "optionsHi": [
+        "बीस मिनट एक घंटे से अधिक हैं।",
+        "तीस मिनट आधा घंटा हैं।",
+        "साठ मिनट आधा घंटा हैं।"
+      ],
+      "explanation": "An hour is 60 minutes. Half of 60 is 30, so 30 minutes is half an hour.",
+      "explanationHi": "एक घंटा साठ मिनट है। साठ का आधा तीस है, इसलिए तीस मिनट आधा घंटा हैं।",
+      "context": "",
+      "contextHi": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q12",
+      "group": "B. Show your steps",
+      "section": "custom",
+      "kind": "normal",
+      "en": "A cartoon begins at 5:30 and ends at 6:00. How long does it last?",
+      "hi": "कार्टून साढ़े पाँच बजे शुरू होता है और छह बजे समाप्त होता है। वह कितनी देर चलता है?",
+      "answers": [
+        "30 minutes"
+      ],
+      "options": [
+        "30 minutes",
+        "60 minutes",
+        "90 minutes"
+      ],
+      "optionsHi": [
+        "तीस मिनट",
+        "साठ मिनट",
+        "नब्बे मिनट"
+      ],
+      "explanation": "Jump forward from 5:30 to 6:00: +30 minutes. You can show this on a number line or with clocks.",
+      "explanationHi": "साढ़े पाँच बजे से छह बजे तक आगे बढ़िए: तीस मिनट। इसे संख्या-रेखा या घड़ियों से दिखा सकते हैं।",
+      "context": "5:30 → (+ ? minutes) → 6:00",
+      "contextHi": "साढ़े पाँच बजे → कितने मिनट बाद? → छह बजे",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q13",
+      "group": "C. Multi-step challenge",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Meera starts homework at 4:30, works for 30 minutes, takes a 30-minute break, then reads for 30 minutes. When does she finish reading?",
+      "hi": "मीरा साढ़े चार बजे गृहकार्य शुरू करती है, तीस मिनट काम करती है, तीस मिनट का विराम लेती है, फिर तीस मिनट पढ़ती है। पढ़ना कब समाप्त होता है?",
+      "answers": [
+        "6:00"
+      ],
+      "options": [
+        "5:00",
+        "5:30",
+        "6:00",
+        "6:30"
+      ],
+      "optionsHi": [
+        "पाँच बजे",
+        "साढ़े पाँच बजे",
+        "छह बजे",
+        "साढ़े छह बजे"
+      ],
+      "explanation": "4:30 + 30 minutes = 5:00; break until 5:30; reading ends at 6:00. Total elapsed time is 90 minutes.",
+      "explanationHi": "साढ़े चार बजे में तीस मिनट जोड़ने पर पाँच बजे; फिर साढ़े पाँच तक विराम; पढ़ना छह बजे समाप्त होता है। कुल नब्बे मिनट बीते।",
+      "context": "",
+      "contextHi": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q14",
+      "group": "C. Find the mistake",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Kabir says 30 minutes after 2:30 is 2:60. Is he correct? Choose the correct time too.",
+      "hi": "कबीर कहता है कि 2:30 के तीस मिनट बाद 2:60 होगा। क्या वह सही है? सही समय भी चुनिए।",
+      "answers": [
+        "No; the correct time is 3:00."
+      ],
+      "options": [
+        "No; the correct time is 3:00.",
+        "Yes; the time is 2:60.",
+        "No; the correct time is 3:30."
+      ],
+      "optionsHi": [
+        "नहीं; सही समय तीन बजे है।",
+        "हाँ; समय दो बजकर साठ मिनट है।",
+        "नहीं; सही समय साढ़े तीन बजे है।"
+      ],
+      "explanation": "No. After 60 minutes, the hour increases and minutes return to 00. So 2:30 + 30 minutes = 3:00.",
+      "explanationHi": "नहीं। साठ मिनट पूरे होने पर घंटा आगे बढ़ता है और मिनट शून्य हो जाते हैं। इसलिए साढ़े दो बजे के तीस मिनट बाद तीन बजे होते हैं।",
+      "context": "",
+      "contextHi": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q15",
+      "group": "C. Library time challenge",
+      "section": "custom",
+      "kind": "normal",
+      "en": "A library opens at 9 AM and closes at 12 noon. Ria arrives at opening time and stays for 1 hour. How much open time is left after she leaves?",
+      "hi": "पुस्तकालय सुबह नौ बजे खुलता है और दोपहर बारह बजे बंद होता है। रिया खुलते ही आती है और एक घंटा रहती है। उसके जाने के बाद पुस्तकालय कितनी देर और खुला रहेगा?",
+      "answers": [
+        "2 hours"
+      ],
+      "options": [
+        "1 hour",
+        "2 hours",
+        "3 hours",
+        "4 hours"
+      ],
+      "optionsHi": [
+        "एक घंटा",
+        "दो घंटे",
+        "तीन घंटे",
+        "चार घंटे"
+      ],
+      "explanation": "9 AM to 12 noon is 3 hours. Ria leaves at 10 AM after a 1-hour visit, so 2 hours remain until noon.",
+      "explanationHi": "सुबह नौ बजे से दोपहर बारह बजे तक तीन घंटे हैं। एक घंटे बाद रिया दस बजे जाती है, इसलिए दोपहर तक दो घंटे बचते हैं।",
+      "context": "",
+      "contextHi": "",
+      "status": "suggested",
+      "sources": []
+    }
+  ],
+  "lessons": [
+    {
+      "en": "Elapsed time is how much time passes between a start and a finish. One hour is 60 minutes.",
+      "hi": "बीता समय शुरुआत और अंत के बीच गुजरने वाला समय है। एक घंटा साठ मिनट होता है।"
+    },
+    {
+      "en": "To find a finish time, count forward from the start. To find a start time, count backward from the finish.",
+      "hi": "समाप्ति का समय जानने के लिए शुरुआत से आगे गिनिए। शुरुआत का समय जानने के लिए समाप्ति से पीछे गिनिए।"
+    },
+    {
+      "en": "Half an hour is 30 minutes. Two half-hours make one whole hour.",
+      "hi": "आधा घंटा तीस मिनट है। दो आधे घंटे मिलकर एक पूरा घंटा बनाते हैं।"
+    },
+    {
+      "en": "At the end of an hour, the hour number changes. Thirty minutes after 2:30 is 3:00, not 2:60.",
+      "hi": "घंटा पूरा होने पर घंटे की संख्या बदलती है। साढ़े दो बजे के तीस मिनट बाद तीन बजे होते हैं, दो बजकर साठ मिनट नहीं।"
+    },
+    {
+      "en": "Break a long problem into steps. Count the working time, break and reading time in order.",
+      "hi": "लंबे प्रश्न को छोटे चरणों में बाँटिए। काम, विराम और पढ़ने का समय क्रम से गिनिए।"
+    }
+  ],
+  "notes": "All 15 questions are included and checked against the teacher answer key. Multipart questions use complete-answer choices. Working and diagrams can be practised in Learn & create. For Q15, the app explicitly assumes Ria arrives at opening time (9 AM), so the 2-hour answer does not depend on an unspecified arrival time. Score is questions correct out of 15.",
+  "creative": {
+    "en": "Draw a number line or two clocks to show the time from 5:30 to 6:00. Show Meera’s homework, break and reading steps. Write how you found a starting time by counting backwards. This working is not automatically graded.",
+    "hi": "साढ़े पाँच बजे से छह बजे तक का समय दिखाने के लिए संख्या-रेखा या दो घड़ियाँ बनाइए। मीरा के गृहकार्य, विराम और पढ़ने के चरण दिखाइए। लिखिए कि पीछे गिनकर शुरुआत का समय कैसे निकाला। इस काम के अंक अपने आप नहीं दिए जाते।",
+    "response": "",
+    "drawingEnabled": true
+  }
+}
