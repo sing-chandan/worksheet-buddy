@@ -1,0 +1,444 @@
+{
+  "schemaVersion": 1,
+  "id": "evs-communication-transport-grade-2",
+  "title": "Communication & Transport",
+  "subject": "EVS",
+  "grade": "2",
+  "source": "Grade_2_Communication_and_Transport_ODA_Worksheet.pdf",
+  "reviewed": true,
+  "createdAt": "2026-12-02",
+  "questions": [
+    {
+      "id": "Q1",
+      "group": "A. School level",
+      "section": "custom",
+      "kind": "normal",
+      "en": "We use a ____ to talk to someone far away. A ____ travels on railway tracks.",
+      "hi": "दूर रहने वाले व्यक्ति से बात करने के लिए हम ____ का उपयोग करते हैं। ____ रेलवे की पटरियों पर चलती है।",
+      "answers": [
+        "Telephone; train"
+      ],
+      "options": [
+        "Telephone; train",
+        "Train; telephone",
+        "Letter; aeroplane",
+        "Aeroplane; letter"
+      ],
+      "optionsHi": [
+        "टेलीफ़ोन; रेलगाड़ी",
+        "रेलगाड़ी; टेलीफ़ोन",
+        "पत्र; हवाई जहाज़",
+        "हवाई जहाज़; पत्र"
+      ],
+      "explanation": "A telephone lets us talk to someone far away. A train travels on railway tracks.",
+      "explanationHi": "टेलीफ़ोन से हम दूर के व्यक्ति से बात कर सकते हैं। रेलगाड़ी रेलवे की पटरियों पर चलती है।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q2",
+      "group": "A. School level",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Which one sends a written message by post?",
+      "hi": "डाक से लिखित संदेश भेजने के लिए किसका उपयोग होता है?",
+      "answers": [
+        "Letter"
+      ],
+      "options": [
+        "Letter",
+        "Bicycle",
+        "Bus"
+      ],
+      "optionsHi": [
+        "पत्र",
+        "साइकिल",
+        "बस"
+      ],
+      "explanation": "A letter carries a written message through the post.",
+      "explanationHi": "पत्र डाक से लिखित संदेश पहुँचाता है।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q3",
+      "group": "A. School level",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Which is a means of water transport?",
+      "hi": "जल परिवहन का साधन कौन-सा है?",
+      "answers": [
+        "Ship"
+      ],
+      "options": [
+        "Ship",
+        "Car",
+        "Scooter"
+      ],
+      "optionsHi": [
+        "जहाज़",
+        "कार",
+        "स्कूटर"
+      ],
+      "explanation": "A ship travels on water.",
+      "explanationHi": "जहाज़ पानी पर चलता है।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q4",
+      "group": "A. Complete the sentence",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Communication helps us share _____.",
+      "hi": "संचार हमें _____ साझा करने में मदद करता है।",
+      "answers": [
+        "Information",
+        "Ideas",
+        "Messages"
+      ],
+      "options": [
+        "Information",
+        "Wheels",
+        "Heavy goods",
+        "Water"
+      ],
+      "optionsHi": [
+        "जानकारी",
+        "पहिए",
+        "भारी सामान",
+        "पानी"
+      ],
+      "explanation": "Communication means sharing information. Ideas and messages are also suitable answers.",
+      "explanationHi": "संचार का अर्थ जानकारी साझा करना है। विचार और संदेश भी उचित उत्तर हैं।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q5",
+      "group": "A. School level",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Which of these is the fastest means of transport?",
+      "hi": "इनमें से परिवहन का सबसे तेज़ साधन कौन-सा है?",
+      "answers": [
+        "Aeroplane"
+      ],
+      "options": [
+        "Bullock cart",
+        "Aeroplane",
+        "Bicycle"
+      ],
+      "optionsHi": [
+        "बैलगाड़ी",
+        "हवाई जहाज़",
+        "साइकिल"
+      ],
+      "explanation": "Among these choices, an aeroplane is the fastest.",
+      "explanationHi": "इन विकल्पों में हवाई जहाज़ सबसे तेज़ है।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q6",
+      "group": "A. Personal example",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Choose one way to communicate with a friend who lives far away.",
+      "hi": "दूर रहने वाले दोस्त से संचार करने का एक तरीका चुनिए।",
+      "answers": [
+        "Make a phone call"
+      ],
+      "options": [
+        "Make a phone call",
+        "Ride a bus without sending a message",
+        "Eat lunch alone"
+      ],
+      "optionsHi": [
+        "फ़ोन पर बात करना",
+        "बिना संदेश भेजे बस की यात्रा करना",
+        "अकेले दोपहर का भोजन करना"
+      ],
+      "explanation": "A phone call is one example. Text messages, email and letters can also help you communicate.",
+      "explanationHi": "फ़ोन पर बात करना एक उदाहरण है। संदेश, ईमेल और पत्र भी संचार में मदद कर सकते हैं।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q7",
+      "group": "B. Match the uses",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Choose the correct uses of telephone, train, letter and ship, in that order.",
+      "hi": "टेलीफ़ोन, रेलगाड़ी, पत्र और जहाज़ के उपयोग इसी क्रम में चुनिए।",
+      "answers": [
+        "Talk far away; carry people on tracks; send written post; travel on water"
+      ],
+      "options": [
+        "Talk far away; carry people on tracks; send written post; travel on water",
+        "Travel on water; send written post; carry people on tracks; talk far away",
+        "Send written post; talk far away; travel on water; carry people on tracks"
+      ],
+      "optionsHi": [
+        "दूर बात करना; पटरियों पर लोगों को ले जाना; डाक से लिखित संदेश भेजना; पानी पर चलना",
+        "पानी पर चलना; डाक से संदेश भेजना; पटरियों पर लोगों को ले जाना; दूर बात करना",
+        "डाक से संदेश भेजना; दूर बात करना; पानी पर चलना; पटरियों पर लोगों को ले जाना"
+      ],
+      "explanation": "Telephone is for talking far away; train carries people on tracks; letter sends written post; ship travels on water. The worksheet matches are 1–c, 2–a, 3–b, 4–d.",
+      "explanationHi": "टेलीफ़ोन दूर बात करने के लिए, रेलगाड़ी पटरियों पर लोगों को ले जाने के लिए, पत्र लिखित डाक के लिए और जहाज़ जल यात्रा के लिए है। मिलान है: 1–c, 2–a, 3–b, 4–d।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q8",
+      "group": "B. Land, water or air",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Classify bus, boat and aeroplane, in that order.",
+      "hi": "बस, नाव और हवाई जहाज़ को इसी क्रम में वर्गीकृत कीजिए।",
+      "answers": [
+        "Land; water; air"
+      ],
+      "options": [
+        "Land; water; air",
+        "Water; air; land",
+        "Air; land; water",
+        "Land; air; water"
+      ],
+      "optionsHi": [
+        "स्थल; जल; वायु",
+        "जल; वायु; स्थल",
+        "वायु; स्थल; जल",
+        "स्थल; वायु; जल"
+      ],
+      "explanation": "A bus travels on land, a boat on water and an aeroplane in the air.",
+      "explanationHi": "बस स्थल पर, नाव जल पर और हवाई जहाज़ वायु में चलता है।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q9",
+      "group": "B. Ways of communication",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Which group contains all the ways of communication from this list: newspaper, train, mobile phone, email?",
+      "hi": "इस सूची से संचार के सभी साधनों वाला समूह चुनिए: समाचार पत्र, रेलगाड़ी, मोबाइल फ़ोन, ईमेल।",
+      "answers": [
+        "Newspaper, mobile phone and email"
+      ],
+      "options": [
+        "Newspaper, mobile phone and email",
+        "Train, mobile phone and email",
+        "Newspaper and train only",
+        "Train only"
+      ],
+      "optionsHi": [
+        "समाचार पत्र, मोबाइल फ़ोन और ईमेल",
+        "रेलगाड़ी, मोबाइल फ़ोन और ईमेल",
+        "केवल समाचार पत्र और रेलगाड़ी",
+        "केवल रेलगाड़ी"
+      ],
+      "explanation": "Newspapers, mobile phones and email share information. A train is a means of transport.",
+      "explanationHi": "समाचार पत्र, मोबाइल फ़ोन और ईमेल जानकारी साझा करते हैं। रेलगाड़ी परिवहन का साधन है।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q10",
+      "group": "B. Think and answer",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Which vehicle can carry many people at the same time?",
+      "hi": "कौन-सा वाहन एक साथ बहुत से लोगों को ले जा सकता है?",
+      "answers": [
+        "Bus"
+      ],
+      "options": [
+        "Bus",
+        "Skateboard",
+        "Bicycle"
+      ],
+      "optionsHi": [
+        "बस",
+        "स्केटबोर्ड",
+        "साइकिल"
+      ],
+      "explanation": "A bus can carry many passengers together.",
+      "explanationHi": "बस एक साथ बहुत से यात्रियों को ले जा सकती है।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q11",
+      "group": "B. Think and answer",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Which means of communication gives news and information in print?",
+      "hi": "संचार का कौन-सा साधन छपी हुई खबरें और जानकारी देता है?",
+      "answers": [
+        "Newspaper"
+      ],
+      "options": [
+        "Newspaper",
+        "Ship",
+        "Helicopter"
+      ],
+      "optionsHi": [
+        "समाचार पत्र",
+        "जहाज़",
+        "हेलीकॉप्टर"
+      ],
+      "explanation": "A printed newspaper gives news and information.",
+      "explanationHi": "छपा हुआ समाचार पत्र खबरें और जानकारी देता है।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q12",
+      "group": "B. Travel safely",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Choose a safe rule for travelling by bus or car.",
+      "hi": "बस या कार से यात्रा करते समय एक सुरक्षित नियम चुनिए।",
+      "answers": [
+        "Use a seat belt where provided and do not lean out"
+      ],
+      "options": [
+        "Use a seat belt where provided and do not lean out",
+        "Lean out of the window",
+        "Stand on the step of a moving bus"
+      ],
+      "optionsHi": [
+        "जहाँ सीट बेल्ट हो उसे लगाइए और बाहर मत झुकिए।",
+        "खिड़की से बाहर झुकिए।",
+        "चलती बस की सीढ़ी पर खड़े होइए।"
+      ],
+      "explanation": "Use a seat belt where provided, do not lean out, and wait for the vehicle to stop before getting on or off.",
+      "explanationHi": "जहाँ सीट बेल्ट हो उसे लगाइए, बाहर मत झुकिए और चढ़ने या उतरने से पहले वाहन रुकने की प्रतीक्षा कीजिए।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q13",
+      "group": "C. Think and answer",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Riya will visit her grandmother across the sea. Choose a suitable transport and a way to communicate before the visit. Either suitable pair is accepted.",
+      "hi": "रिया समुद्र के पार अपनी दादी या नानी से मिलने जाएगी। उचित परिवहन और पहले संपर्क करने का तरीका चुनिए। दोनों उचित जोड़ों में से कोई भी स्वीकार है।",
+      "answers": [
+        "Ship; phone call",
+        "Aeroplane; video call"
+      ],
+      "options": [
+        "Ship; phone call",
+        "Aeroplane; video call",
+        "Bicycle; car",
+        "Train; scooter"
+      ],
+      "optionsHi": [
+        "जहाज़; फ़ोन पर बात करना",
+        "हवाई जहाज़; वीडियो कॉल",
+        "साइकिल; कार",
+        "रेलगाड़ी; स्कूटर"
+      ],
+      "explanation": "Depending on the route, she could use a ship or an aeroplane. Phone calls, video calls, letters and email are ways to communicate before visiting.",
+      "explanationHi": "रास्ते के अनुसार वह जहाज़ या हवाई जहाज़ से जा सकती है। मिलने से पहले फ़ोन, वीडियो कॉल, पत्र या ईमेल से संपर्क कर सकती है।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q14",
+      "group": "C. Find the mistake",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Aman says, “A ship travels through the air.” Is he right? Choose a correct fact too.",
+      "hi": "अमन कहता है, “जहाज़ हवा में चलता है।” क्या वह सही है? सही बात भी चुनिए।",
+      "answers": [
+        "No; a ship travels on water."
+      ],
+      "options": [
+        "No; a ship travels on water.",
+        "Yes; a ship flies in the air.",
+        "No; a ship runs on railway tracks."
+      ],
+      "optionsHi": [
+        "नहीं; जहाज़ पानी पर चलता है।",
+        "हाँ; जहाज़ हवा में उड़ता है।",
+        "नहीं; जहाज़ रेलवे की पटरियों पर चलता है।"
+      ],
+      "explanation": "No. A ship is water transport, not air transport.",
+      "explanationHi": "नहीं। जहाज़ जल परिवहन का साधन है, वायु परिवहन का नहीं।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    },
+    {
+      "id": "Q15",
+      "group": "C. Category challenge",
+      "section": "custom",
+      "kind": "normal",
+      "en": "Choose two examples of land transport and two examples of communication.",
+      "hi": "स्थल परिवहन के दो और संचार के दो उदाहरण चुनिए।",
+      "answers": [
+        "Land: bus and car; communication: telephone and letter"
+      ],
+      "options": [
+        "Land: bus and car; communication: telephone and letter",
+        "Land: telephone and email; communication: bus and car",
+        "Land: ship and aeroplane; communication: train and bicycle"
+      ],
+      "optionsHi": [
+        "स्थल: बस और कार; संचार: टेलीफ़ोन और पत्र",
+        "स्थल: टेलीफ़ोन और ईमेल; संचार: बस और कार",
+        "स्थल: जहाज़ और हवाई जहाज़; संचार: रेलगाड़ी और साइकिल"
+      ],
+      "explanation": "Bus and car are land transport. Telephone and letter are communication. Other correct examples are also possible.",
+      "explanationHi": "बस और कार स्थल परिवहन हैं। टेलीफ़ोन और पत्र संचार के साधन हैं। दूसरे सही उदाहरण भी हो सकते हैं।",
+      "context": "",
+      "status": "suggested",
+      "sources": []
+    }
+  ],
+  "lessons": [
+    {
+      "en": "Communication means sharing information, ideas and messages. We can speak, write letters, call or send messages.",
+      "hi": "संचार का अर्थ जानकारी, विचार और संदेश साझा करना है। हम बोल सकते हैं, पत्र लिख सकते हैं, फ़ोन कर सकते हैं या संदेश भेज सकते हैं।"
+    },
+    {
+      "en": "Transport moves people and goods from one place to another. Cars, buses, bicycles and trains are land transport.",
+      "hi": "परिवहन लोगों और सामान को एक जगह से दूसरी जगह ले जाता है। कार, बस, साइकिल और रेलगाड़ी स्थल परिवहन हैं।"
+    },
+    {
+      "en": "Boats and ships are water transport. Aeroplanes and helicopters are air transport.",
+      "hi": "नाव और जहाज़ जल परिवहन हैं। हवाई जहाज़ और हेलीकॉप्टर वायु परिवहन हैं।"
+    },
+    {
+      "en": "Letters are still used today. Phones and email can also help people share messages quickly over long distances.",
+      "hi": "आज भी पत्रों का उपयोग होता है। फ़ोन और ईमेल भी दूर तक संदेश जल्दी पहुँचाने में मदद कर सकते हैं।"
+    },
+    {
+      "en": "Follow travel safety rules. Do not lean out of a vehicle and wait until it stops before getting on or off.",
+      "hi": "यात्रा के सुरक्षा नियम मानिए। वाहन से बाहर मत झुकिए और चढ़ने या उतरने से पहले उसके रुकने की प्रतीक्षा कीजिए।"
+    }
+  ],
+  "notes": "All 15 numbered questions are included and checked against the teacher key. Multipart and matching questions use complete-answer choices. Personal-response questions use suitable examples, not the only valid answers. Q13 accepts both ship/phone-call and aeroplane/video-call choices, depending on the route. Score is questions correct out of 15.",
+  "creative": {
+    "en": "Write or draw two ways to travel and two ways to communicate. Describe how you would contact a far-away friend and one safety rule for your journey. Compare how people sent messages long ago with how they do it today. Your own suitable answers can differ from the examples; this work is not automatically graded.",
+    "hi": "यात्रा और संचार के दो-दो तरीके लिखिए या चित्र बनाइए। बताइए कि आप दूर के दोस्त से कैसे संपर्क करेंगे और यात्रा का एक सुरक्षा नियम लिखिए। पुराने समय और आज के संदेश भेजने के तरीकों की तुलना कीजिए। आपके उचित उत्तर उदाहरणों से अलग हो सकते हैं; इस काम के अंक अपने आप नहीं दिए जाते।",
+    "response": "",
+    "drawingEnabled": true
+  }
+}
