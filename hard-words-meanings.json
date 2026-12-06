@@ -1,0 +1,690 @@
+{
+  "schemaVersion": 1,
+  "id": "english-hard-words-meanings-notebook",
+  "title": "Hard Words & Meanings — Notebook",
+  "subject": "English",
+  "grade": "2",
+  "source": "Two uploaded handwritten notebook pages",
+  "reviewed": true,
+  "createdAt": "2026-12-06",
+  "spellBee": true,
+  "spellWords": [
+    {
+      "id": "hard-notebook-1",
+      "subject": "English",
+      "word": "Project",
+      "language": "en",
+      "meaningEn": "a planned piece of work",
+      "meaningHi": "किसी योजना के अनुसार किया जाने वाला काम",
+      "exampleEn": "We made a science project.",
+      "exampleHi": "हमने विज्ञान का एक प्रोजेक्ट बनाया।",
+      "accepted": [
+        "Project"
+      ],
+      "note": ""
+    },
+    {
+      "id": "hard-notebook-2",
+      "subject": "English",
+      "word": "Gesture",
+      "language": "en",
+      "meaningEn": "a movement that expresses an idea or feeling",
+      "meaningHi": "भाव या विचार बताने वाला इशारा",
+      "exampleEn": "A wave is a friendly gesture.",
+      "exampleHi": "हाथ हिलाना दोस्ताना इशारा है।",
+      "accepted": [
+        "Gesture"
+      ],
+      "note": "Provisional reading from unclear handwriting. Please confirm this word with the parent or teacher."
+    },
+    {
+      "id": "hard-notebook-3",
+      "subject": "English",
+      "word": "Pigeon",
+      "language": "en",
+      "meaningEn": "a bird often seen near homes",
+      "meaningHi": "कबूतर",
+      "exampleEn": "The pigeon sat on the roof.",
+      "exampleHi": "कबूतर छत पर बैठा था।",
+      "accepted": [
+        "Pigeon"
+      ],
+      "note": ""
+    },
+    {
+      "id": "hard-notebook-4",
+      "subject": "English",
+      "word": "Sorted",
+      "language": "en",
+      "meaningEn": "put into groups or a useful order",
+      "meaningHi": "छाँटा हुआ या क्रम में रखा हुआ",
+      "exampleEn": "I sorted my books by size.",
+      "exampleHi": "मैंने अपनी किताबें आकार के अनुसार छाँटीं।",
+      "accepted": [
+        "Sorted"
+      ],
+      "note": ""
+    },
+    {
+      "id": "hard-notebook-5",
+      "subject": "English",
+      "word": "Urgent",
+      "language": "en",
+      "meaningEn": "needing attention very soon",
+      "meaningHi": "जिस पर तुरंत ध्यान देना ज़रूरी हो",
+      "exampleEn": "This urgent message needs a quick reply.",
+      "exampleHi": "इस ज़रूरी संदेश का जल्दी उत्तर चाहिए।",
+      "accepted": [
+        "Urgent"
+      ],
+      "note": ""
+    },
+    {
+      "id": "hard-notebook-6",
+      "subject": "English",
+      "word": "Machine",
+      "language": "en",
+      "meaningEn": "a device that helps us do work",
+      "meaningHi": "काम करने में मदद देने वाला यंत्र",
+      "exampleEn": "A washing machine washes clothes.",
+      "exampleHi": "कपड़े धोने की मशीन कपड़े धोती है।",
+      "accepted": [
+        "Machine"
+      ],
+      "note": ""
+    },
+    {
+      "id": "hard-notebook-7",
+      "subject": "English",
+      "word": "Grant",
+      "language": "en",
+      "meaningEn": "to give or allow something",
+      "meaningHi": "देना या अनुमति देना",
+      "exampleEn": "The teacher will grant permission.",
+      "exampleHi": "शिक्षिका अनुमति देंगी।",
+      "accepted": [
+        "Grant"
+      ],
+      "note": "Provisional reading from unclear handwriting. Please confirm this word with the parent or teacher."
+    },
+    {
+      "id": "hard-notebook-8",
+      "subject": "English",
+      "word": "Images",
+      "language": "en",
+      "meaningEn": "pictures",
+      "meaningHi": "चित्र या तस्वीरें",
+      "exampleEn": "The book has colourful images.",
+      "exampleHi": "किताब में रंगीन चित्र हैं।",
+      "accepted": [
+        "Images"
+      ],
+      "note": ""
+    },
+    {
+      "id": "hard-notebook-9",
+      "subject": "English",
+      "word": "Recent",
+      "language": "en",
+      "meaningEn": "happening or made not long ago",
+      "meaningHi": "हाल का या थोड़े समय पहले का",
+      "exampleEn": "This is a recent photo.",
+      "exampleHi": "यह हाल की तस्वीर है।",
+      "accepted": [
+        "Recent"
+      ],
+      "note": "Provisional reading from unclear handwriting. Please confirm this word with the parent or teacher."
+    },
+    {
+      "id": "hard-notebook-10",
+      "subject": "English",
+      "word": "Service",
+      "language": "en",
+      "meaningEn": "help or work done for others",
+      "meaningHi": "दूसरों की मदद या उनके लिए किया गया काम; सेवा",
+      "exampleEn": "The bus service helps people travel.",
+      "exampleHi": "बस सेवा लोगों को यात्रा करने में मदद करती है।",
+      "accepted": [
+        "Service"
+      ],
+      "note": ""
+    },
+    {
+      "id": "hard-notebook-11",
+      "subject": "English",
+      "word": "Language",
+      "language": "en",
+      "meaningEn": "the words and signs people use to communicate",
+      "meaningHi": "बातचीत और संचार में उपयोग होने वाली भाषा",
+      "exampleEn": "Hindi is a language.",
+      "exampleHi": "हिंदी एक भाषा है।",
+      "accepted": [
+        "Language"
+      ],
+      "note": ""
+    },
+    {
+      "id": "hard-notebook-12",
+      "subject": "English",
+      "word": "Document",
+      "language": "en",
+      "meaningEn": "a record with written information",
+      "meaningHi": "लिखित जानकारी वाला दस्तावेज़",
+      "exampleEn": "Keep the document in a folder.",
+      "exampleHi": "दस्तावेज़ को फ़ोल्डर में रखिए।",
+      "accepted": [
+        "Document"
+      ],
+      "note": ""
+    },
+    {
+      "id": "hard-notebook-13",
+      "subject": "English",
+      "word": "Flight",
+      "language": "en",
+      "meaningEn": "a journey through the air",
+      "meaningHi": "हवाई यात्रा या उड़ान",
+      "exampleEn": "Our flight leaves in the morning.",
+      "exampleHi": "हमारी उड़ान सुबह रवाना होती है।",
+      "accepted": [
+        "Flight"
+      ],
+      "note": ""
+    },
+    {
+      "id": "hard-notebook-14",
+      "subject": "English",
+      "word": "Earlier",
+      "language": "en",
+      "meaningEn": "before a particular time",
+      "meaningHi": "पहले",
+      "exampleEn": "I finished my homework earlier.",
+      "exampleHi": "मैंने अपना गृहकार्य पहले पूरा कर लिया था।",
+      "accepted": [
+        "Earlier"
+      ],
+      "note": ""
+    },
+    {
+      "id": "hard-notebook-15",
+      "subject": "English",
+      "word": "Invention",
+      "language": "en",
+      "meaningEn": "a new thing that someone creates",
+      "meaningHi": "किसी की बनाई नई चीज़; आविष्कार",
+      "exampleEn": "The telephone was a useful invention.",
+      "exampleHi": "टेलीफ़ोन एक उपयोगी आविष्कार था।",
+      "accepted": [
+        "Invention"
+      ],
+      "note": ""
+    },
+    {
+      "id": "hard-notebook-16",
+      "subject": "English",
+      "word": "Broadly",
+      "language": "en",
+      "meaningEn": "generally, without every small detail",
+      "meaningHi": "सामान्य रूप से, हर छोटी बात बताए बिना",
+      "exampleEn": "Broadly, vehicles travel on land, water or in the air.",
+      "exampleHi": "सामान्य रूप से वाहन स्थल, जल या वायु में यात्रा करते हैं।",
+      "accepted": [
+        "Broadly"
+      ],
+      "note": ""
+    },
+    {
+      "id": "hard-notebook-17",
+      "subject": "English",
+      "word": "Include",
+      "language": "en",
+      "meaningEn": "to make something part of a group or whole",
+      "meaningHi": "शामिल करना",
+      "exampleEn": "Please include your name on the page.",
+      "exampleHi": "कृपया पन्ने पर अपना नाम भी शामिल कीजिए।",
+      "accepted": [
+        "Include"
+      ],
+      "note": ""
+    },
+    {
+      "id": "hard-notebook-18",
+      "subject": "English",
+      "word": "Metro",
+      "language": "en",
+      "meaningEn": "a railway system used in a city",
+      "meaningHi": "शहर में चलने वाली मेट्रो रेल",
+      "exampleEn": "We travel by metro.",
+      "exampleHi": "हम मेट्रो से यात्रा करते हैं।",
+      "accepted": [
+        "Metro"
+      ],
+      "note": ""
+    },
+    {
+      "id": "hard-notebook-19",
+      "subject": "English",
+      "word": "Engine",
+      "language": "en",
+      "meaningEn": "a machine that provides power to move a vehicle",
+      "meaningHi": "वाहन को चलाने की शक्ति देने वाला इंजन",
+      "exampleEn": "The engine helps the train move.",
+      "exampleHi": "इंजन रेलगाड़ी चलाने में मदद करता है।",
+      "accepted": [
+        "Engine"
+      ],
+      "note": ""
+    },
+    {
+      "id": "hard-notebook-20",
+      "subject": "English",
+      "word": "Vacation",
+      "language": "en",
+      "meaningEn": "a holiday or break from school or work",
+      "meaningHi": "स्कूल या काम से छुट्टी",
+      "exampleEn": "We visited our grandparents during vacation.",
+      "exampleHi": "हम छुट्टियों में दादा-दादी से मिलने गए।",
+      "accepted": [
+        "Vacation"
+      ],
+      "note": ""
+    },
+    {
+      "id": "hard-notebook-21",
+      "subject": "English",
+      "word": "Distance",
+      "language": "en",
+      "meaningEn": "the space between two places or things",
+      "meaningHi": "दो जगहों या चीज़ों के बीच की दूरी",
+      "exampleEn": "The distance to school is two kilometres.",
+      "exampleHi": "स्कूल की दूरी दो किलोमीटर है।",
+      "accepted": [
+        "Distance"
+      ],
+      "note": ""
+    }
+  ],
+  "questions": [
+    {
+      "id": "hard-notebook-1",
+      "kind": "normal",
+      "section": "custom",
+      "en": "Listen and spell the word.",
+      "hi": "शब्द सुनिए और उसकी वर्तनी लिखिए।",
+      "answers": [
+        "Project"
+      ],
+      "options": [],
+      "optionsHi": [],
+      "explanation": "a planned piece of work",
+      "explanationHi": "किसी योजना के अनुसार किया जाने वाला काम"
+    },
+    {
+      "id": "hard-notebook-2",
+      "kind": "normal",
+      "section": "custom",
+      "en": "Listen and spell the word.",
+      "hi": "शब्द सुनिए और उसकी वर्तनी लिखिए।",
+      "answers": [
+        "Gesture"
+      ],
+      "options": [],
+      "optionsHi": [],
+      "explanation": "a movement that expresses an idea or feeling",
+      "explanationHi": "भाव या विचार बताने वाला इशारा"
+    },
+    {
+      "id": "hard-notebook-3",
+      "kind": "normal",
+      "section": "custom",
+      "en": "Listen and spell the word.",
+      "hi": "शब्द सुनिए और उसकी वर्तनी लिखिए।",
+      "answers": [
+        "Pigeon"
+      ],
+      "options": [],
+      "optionsHi": [],
+      "explanation": "a bird often seen near homes",
+      "explanationHi": "कबूतर"
+    },
+    {
+      "id": "hard-notebook-4",
+      "kind": "normal",
+      "section": "custom",
+      "en": "Listen and spell the word.",
+      "hi": "शब्द सुनिए और उसकी वर्तनी लिखिए।",
+      "answers": [
+        "Sorted"
+      ],
+      "options": [],
+      "optionsHi": [],
+      "explanation": "put into groups or a useful order",
+      "explanationHi": "छाँटा हुआ या क्रम में रखा हुआ"
+    },
+    {
+      "id": "hard-notebook-5",
+      "kind": "normal",
+      "section": "custom",
+      "en": "Listen and spell the word.",
+      "hi": "शब्द सुनिए और उसकी वर्तनी लिखिए।",
+      "answers": [
+        "Urgent"
+      ],
+      "options": [],
+      "optionsHi": [],
+      "explanation": "needing attention very soon",
+      "explanationHi": "जिस पर तुरंत ध्यान देना ज़रूरी हो"
+    },
+    {
+      "id": "hard-notebook-6",
+      "kind": "normal",
+      "section": "custom",
+      "en": "Listen and spell the word.",
+      "hi": "शब्द सुनिए और उसकी वर्तनी लिखिए।",
+      "answers": [
+        "Machine"
+      ],
+      "options": [],
+      "optionsHi": [],
+      "explanation": "a device that helps us do work",
+      "explanationHi": "काम करने में मदद देने वाला यंत्र"
+    },
+    {
+      "id": "hard-notebook-7",
+      "kind": "normal",
+      "section": "custom",
+      "en": "Listen and spell the word.",
+      "hi": "शब्द सुनिए और उसकी वर्तनी लिखिए।",
+      "answers": [
+        "Grant"
+      ],
+      "options": [],
+      "optionsHi": [],
+      "explanation": "to give or allow something",
+      "explanationHi": "देना या अनुमति देना"
+    },
+    {
+      "id": "hard-notebook-8",
+      "kind": "normal",
+      "section": "custom",
+      "en": "Listen and spell the word.",
+      "hi": "शब्द सुनिए और उसकी वर्तनी लिखिए।",
+      "answers": [
+        "Images"
+      ],
+      "options": [],
+      "optionsHi": [],
+      "explanation": "pictures",
+      "explanationHi": "चित्र या तस्वीरें"
+    },
+    {
+      "id": "hard-notebook-9",
+      "kind": "normal",
+      "section": "custom",
+      "en": "Listen and spell the word.",
+      "hi": "शब्द सुनिए और उसकी वर्तनी लिखिए।",
+      "answers": [
+        "Recent"
+      ],
+      "options": [],
+      "optionsHi": [],
+      "explanation": "happening or made not long ago",
+      "explanationHi": "हाल का या थोड़े समय पहले का"
+    },
+    {
+      "id": "hard-notebook-10",
+      "kind": "normal",
+      "section": "custom",
+      "en": "Listen and spell the word.",
+      "hi": "शब्द सुनिए और उसकी वर्तनी लिखिए।",
+      "answers": [
+        "Service"
+      ],
+      "options": [],
+      "optionsHi": [],
+      "explanation": "help or work done for others",
+      "explanationHi": "दूसरों की मदद या उनके लिए किया गया काम; सेवा"
+    },
+    {
+      "id": "hard-notebook-11",
+      "kind": "normal",
+      "section": "custom",
+      "en": "Listen and spell the word.",
+      "hi": "शब्द सुनिए और उसकी वर्तनी लिखिए।",
+      "answers": [
+        "Language"
+      ],
+      "options": [],
+      "optionsHi": [],
+      "explanation": "the words and signs people use to communicate",
+      "explanationHi": "बातचीत और संचार में उपयोग होने वाली भाषा"
+    },
+    {
+      "id": "hard-notebook-12",
+      "kind": "normal",
+      "section": "custom",
+      "en": "Listen and spell the word.",
+      "hi": "शब्द सुनिए और उसकी वर्तनी लिखिए।",
+      "answers": [
+        "Document"
+      ],
+      "options": [],
+      "optionsHi": [],
+      "explanation": "a record with written information",
+      "explanationHi": "लिखित जानकारी वाला दस्तावेज़"
+    },
+    {
+      "id": "hard-notebook-13",
+      "kind": "normal",
+      "section": "custom",
+      "en": "Listen and spell the word.",
+      "hi": "शब्द सुनिए और उसकी वर्तनी लिखिए।",
+      "answers": [
+        "Flight"
+      ],
+      "options": [],
+      "optionsHi": [],
+      "explanation": "a journey through the air",
+      "explanationHi": "हवाई यात्रा या उड़ान"
+    },
+    {
+      "id": "hard-notebook-14",
+      "kind": "normal",
+      "section": "custom",
+      "en": "Listen and spell the word.",
+      "hi": "शब्द सुनिए और उसकी वर्तनी लिखिए।",
+      "answers": [
+        "Earlier"
+      ],
+      "options": [],
+      "optionsHi": [],
+      "explanation": "before a particular time",
+      "explanationHi": "पहले"
+    },
+    {
+      "id": "hard-notebook-15",
+      "kind": "normal",
+      "section": "custom",
+      "en": "Listen and spell the word.",
+      "hi": "शब्द सुनिए और उसकी वर्तनी लिखिए।",
+      "answers": [
+        "Invention"
+      ],
+      "options": [],
+      "optionsHi": [],
+      "explanation": "a new thing that someone creates",
+      "explanationHi": "किसी की बनाई नई चीज़; आविष्कार"
+    },
+    {
+      "id": "hard-notebook-16",
+      "kind": "normal",
+      "section": "custom",
+      "en": "Listen and spell the word.",
+      "hi": "शब्द सुनिए और उसकी वर्तनी लिखिए।",
+      "answers": [
+        "Broadly"
+      ],
+      "options": [],
+      "optionsHi": [],
+      "explanation": "generally, without every small detail",
+      "explanationHi": "सामान्य रूप से, हर छोटी बात बताए बिना"
+    },
+    {
+      "id": "hard-notebook-17",
+      "kind": "normal",
+      "section": "custom",
+      "en": "Listen and spell the word.",
+      "hi": "शब्द सुनिए और उसकी वर्तनी लिखिए।",
+      "answers": [
+        "Include"
+      ],
+      "options": [],
+      "optionsHi": [],
+      "explanation": "to make something part of a group or whole",
+      "explanationHi": "शामिल करना"
+    },
+    {
+      "id": "hard-notebook-18",
+      "kind": "normal",
+      "section": "custom",
+      "en": "Listen and spell the word.",
+      "hi": "शब्द सुनिए और उसकी वर्तनी लिखिए।",
+      "answers": [
+        "Metro"
+      ],
+      "options": [],
+      "optionsHi": [],
+      "explanation": "a railway system used in a city",
+      "explanationHi": "शहर में चलने वाली मेट्रो रेल"
+    },
+    {
+      "id": "hard-notebook-19",
+      "kind": "normal",
+      "section": "custom",
+      "en": "Listen and spell the word.",
+      "hi": "शब्द सुनिए और उसकी वर्तनी लिखिए।",
+      "answers": [
+        "Engine"
+      ],
+      "options": [],
+      "optionsHi": [],
+      "explanation": "a machine that provides power to move a vehicle",
+      "explanationHi": "वाहन को चलाने की शक्ति देने वाला इंजन"
+    },
+    {
+      "id": "hard-notebook-20",
+      "kind": "normal",
+      "section": "custom",
+      "en": "Listen and spell the word.",
+      "hi": "शब्द सुनिए और उसकी वर्तनी लिखिए।",
+      "answers": [
+        "Vacation"
+      ],
+      "options": [],
+      "optionsHi": [],
+      "explanation": "a holiday or break from school or work",
+      "explanationHi": "स्कूल या काम से छुट्टी"
+    },
+    {
+      "id": "hard-notebook-21",
+      "kind": "normal",
+      "section": "custom",
+      "en": "Listen and spell the word.",
+      "hi": "शब्द सुनिए और उसकी वर्तनी लिखिए।",
+      "answers": [
+        "Distance"
+      ],
+      "options": [],
+      "optionsHi": [],
+      "explanation": "the space between two places or things",
+      "explanationHi": "दो जगहों या चीज़ों के बीच की दूरी"
+    }
+  ],
+  "lessons": [
+    {
+      "en": "Project — a planned piece of work",
+      "hi": "किसी योजना के अनुसार किया जाने वाला काम"
+    },
+    {
+      "en": "Gesture — a movement that expresses an idea or feeling",
+      "hi": "भाव या विचार बताने वाला इशारा"
+    },
+    {
+      "en": "Pigeon — a bird often seen near homes",
+      "hi": "कबूतर"
+    },
+    {
+      "en": "Sorted — put into groups or a useful order",
+      "hi": "छाँटा हुआ या क्रम में रखा हुआ"
+    },
+    {
+      "en": "Urgent — needing attention very soon",
+      "hi": "जिस पर तुरंत ध्यान देना ज़रूरी हो"
+    },
+    {
+      "en": "Machine — a device that helps us do work",
+      "hi": "काम करने में मदद देने वाला यंत्र"
+    },
+    {
+      "en": "Grant — to give or allow something",
+      "hi": "देना या अनुमति देना"
+    },
+    {
+      "en": "Images — pictures",
+      "hi": "चित्र या तस्वीरें"
+    },
+    {
+      "en": "Recent — happening or made not long ago",
+      "hi": "हाल का या थोड़े समय पहले का"
+    },
+    {
+      "en": "Service — help or work done for others",
+      "hi": "दूसरों की मदद या उनके लिए किया गया काम; सेवा"
+    },
+    {
+      "en": "Language — the words and signs people use to communicate",
+      "hi": "बातचीत और संचार में उपयोग होने वाली भाषा"
+    },
+    {
+      "en": "Document — a record with written information",
+      "hi": "लिखित जानकारी वाला दस्तावेज़"
+    },
+    {
+      "en": "Flight — a journey through the air",
+      "hi": "हवाई यात्रा या उड़ान"
+    },
+    {
+      "en": "Earlier — before a particular time",
+      "hi": "पहले"
+    },
+    {
+      "en": "Invention — a new thing that someone creates",
+      "hi": "किसी की बनाई नई चीज़; आविष्कार"
+    },
+    {
+      "en": "Broadly — generally, without every small detail",
+      "hi": "सामान्य रूप से, हर छोटी बात बताए बिना"
+    },
+    {
+      "en": "Include — to make something part of a group or whole",
+      "hi": "शामिल करना"
+    },
+    {
+      "en": "Metro — a railway system used in a city",
+      "hi": "शहर में चलने वाली मेट्रो रेल"
+    },
+    {
+      "en": "Engine — a machine that provides power to move a vehicle",
+      "hi": "वाहन को चलाने की शक्ति देने वाला इंजन"
+    },
+    {
+      "en": "Vacation — a holiday or break from school or work",
+      "hi": "स्कूल या काम से छुट्टी"
+    },
+    {
+      "en": "Distance — the space between two places or things",
+      "hi": "दो जगहों या चीज़ों के बीच की दूरी"
+    }
+  ],
+  "notes": "21 words transcribed from two notebook photos. Gesture, Grant and Recent are provisional readings and are flagged. Clear misspellings are presented in standard spelling. This is a separate list; the October Spell Bee is preserved. Meanings and examples are learning aids, not copied definitions from the notebook."
+}
